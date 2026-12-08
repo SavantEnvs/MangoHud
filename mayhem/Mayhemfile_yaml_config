@@ -1,0 +1,11 @@
+project: savantenvs/MangoHud
+target: yaml_config
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/yaml_config/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_yaml_config
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,210 @@
+case missing_file_uses_builtin_hud
+font=<default> font_size=24 fps_limit=0 no_display=0 hide_hud=0 output=<app> remember_focus=0
+blacklist=[] blacklisted gamescope=1 game.exe=0 other=0
+windows=1
+window 0 background=1 position=10,10
+  table font=<> font_size=24 cols=3 padding=0 col_gap=8 row_gap=-2 debug=0 trim=0 rows=8
+    [0,0] text <GPU> hex=475055 color=2e9762 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,1] value GPU0.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,2] value GPU0.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,0] null
+    [1,1] value GPU0.CORE_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,2] value GPU0.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,0] text <CPU> hex=435055 color=2e97cb style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,1] value CPU.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,2] value CPU.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,0] null
+    [3,1] value CPU.FREQ unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,2] value CPU.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,0] text <VRAM> hex=5652414d color=ad64c1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,1] value GPU0.VRAM_USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,2] value GPU0.VRAM_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,0] text <RAM> hex=52414d color=c26693 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,1] value RAM.USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,2] value RAM.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,0] value GLOBAL.ENGINE_NAME unit=<>/0 color=eb5b5b precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,1] value GLOBAL.FPS unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,2] value GLOBAL.FRAMETIME unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [7,0] graph GLOBAL.FRAMETIMES style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=3 truncate=0 reserve=4/0 align=0}
+    [7,1] null
+    [7,2] null
+case builtin_hud_yaml_from_file
+font=<default> font_size=24 fps_limit=0 no_display=0 hide_hud=0 output=<app> remember_focus=0
+blacklist=[] blacklisted gamescope=1 game.exe=0 other=0
+windows=1
+window 0 background=1 position=10,10
+  table font=<> font_size=24 cols=3 padding=0 col_gap=8 row_gap=-2 debug=0 trim=0 rows=8
+    [0,0] text <GPU> hex=475055 color=2e9762 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,1] value GPU0.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,2] value GPU0.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,0] null
+    [1,1] value GPU0.CORE_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,2] value GPU0.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,0] text <CPU> hex=435055 color=2e97cb style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,1] value CPU.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,2] value CPU.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,0] null
+    [3,1] value CPU.FREQ unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,2] value CPU.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,0] text <VRAM> hex=5652414d color=ad64c1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,1] value GPU0.VRAM_USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,2] value GPU0.VRAM_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,0] text <RAM> hex=52414d color=c26693 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,1] value RAM.USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,2] value RAM.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,0] value GLOBAL.ENGINE_NAME unit=<>/0 color=eb5b5b precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,1] value GLOBAL.FPS unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,2] value GLOBAL.FRAMETIME unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [7,0] graph GLOBAL.FRAMETIMES style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=3 truncate=0 reserve=4/0 align=0}
+    [7,1] null
+    [7,2] null
+case options_and_all_cell_kinds
+font=<Hack> font_size=18 fps_limit=144.5 no_display=1 hide_hud=1 output=<server> remember_focus=1
+blacklist=[game.exe,launcher] blacklisted gamescope=1 game.exe=1 other=0
+windows=1
+window 0 background=1 position=10,10
+  table font=<Mono> font_size=18 cols=3 padding=2.5 col_gap=0 row_gap=1.5 debug=1 trim=1 rows=4
+    [0,0] text <Hello> hex=48656c6c6f color=112233 style{pad=-1 sep=1 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=2 truncate=0 reserve=4/0 align=3}
+    [0,1] null
+    [0,2] value CPU.LOAD unit=<%>/1 color=FFFFFFFF precision=2 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=4 reserve=6/1 align=0}
+    [1,0] progress GPU1.LOAD min=10 max=GPU1.MAX unit=<>/1 text=<bar> color=FFFFFFFF bg=000000 precision=0 style{pad=1.5 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<000000> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,1] format <{} / {}> unit=<MB> values=[RAM.USED,GLOBAL.FPS] color=FFFFFFFF style{pad=-1 sep=0 sep_text=< | > sep_color=ff0000 sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,2] null
+    [2,0] graph GLOBAL.FRAMETIMES style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=12 font_scale=1.5 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,1] exec <echo hi> unit=<s> color=FFFFFFFF style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<445566> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=2}
+    [2,2] text <> hex=ee8086 color=abcdef style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,0] table style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+      table font=<> font_size=18 cols=2 padding=1 col_gap=8 row_gap=-2 debug=0 trim=0 rows=1
+        [0,0] text <inner> hex=696e6e6572 color=FFFFFFFF style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+        [0,1] value GLOBAL.FPS unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+case hud_windows_and_clamped_options
+font=<default> font_size=24 fps_limit=0 no_display=0 hide_hud=0 output=<app> remember_focus=0
+blacklist=[] blacklisted gamescope=1 game.exe=0 other=0
+windows=2
+window 0 background=0 position=100,250.5
+  table font=<> font_size=24 cols=2 padding=0 col_gap=8 row_gap=-2 debug=0 trim=0 rows=1
+    [0,0] text <A> hex=41 color=FFFFFFFF style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,1] value GPU0.TEMP unit=<C>/1 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+window 1 background=1 position=10,10
+  table font=<Big> font_size=24 cols=1 padding=0 col_gap=8 row_gap=-2 debug=0 trim=0 rows=1
+    [0,0] progress GLOBAL.FPS min=GPU0.MIN max=240 unit=<>/0 text=<> color=FFFFFFFF bg=303030FF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+case invalid_yaml_falls_back
+font=<default> font_size=24 fps_limit=0 no_display=0 hide_hud=0 output=<app> remember_focus=0
+blacklist=[] blacklisted gamescope=1 game.exe=0 other=0
+windows=1
+window 0 background=1 position=10,10
+  table font=<> font_size=24 cols=3 padding=0 col_gap=8 row_gap=-2 debug=0 trim=0 rows=8
+    [0,0] text <GPU> hex=475055 color=2e9762 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,1] value GPU0.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,2] value GPU0.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,0] null
+    [1,1] value GPU0.CORE_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,2] value GPU0.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,0] text <CPU> hex=435055 color=2e97cb style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,1] value CPU.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,2] value CPU.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,0] null
+    [3,1] value CPU.FREQ unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,2] value CPU.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,0] text <VRAM> hex=5652414d color=ad64c1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,1] value GPU0.VRAM_USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,2] value GPU0.VRAM_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,0] text <RAM> hex=52414d color=c26693 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,1] value RAM.USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,2] value RAM.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,0] value GLOBAL.ENGINE_NAME unit=<>/0 color=eb5b5b precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,1] value GLOBAL.FPS unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,2] value GLOBAL.FRAMETIME unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [7,0] graph GLOBAL.FRAMETIMES style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=3 truncate=0 reserve=4/0 align=0}
+    [7,1] null
+    [7,2] null
+case validation_failure_keeps_options
+font=<default> font_size=30 fps_limit=60 no_display=0 hide_hud=0 output=<app> remember_focus=0
+blacklist=[] blacklisted gamescope=1 game.exe=0 other=0
+windows=1
+window 0 background=1 position=10,10
+  table font=<> font_size=30 cols=3 padding=0 col_gap=8 row_gap=-2 debug=0 trim=0 rows=8
+    [0,0] text <GPU> hex=475055 color=2e9762 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,1] value GPU0.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,2] value GPU0.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,0] null
+    [1,1] value GPU0.CORE_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,2] value GPU0.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,0] text <CPU> hex=435055 color=2e97cb style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,1] value CPU.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,2] value CPU.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,0] null
+    [3,1] value CPU.FREQ unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,2] value CPU.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,0] text <VRAM> hex=5652414d color=ad64c1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,1] value GPU0.VRAM_USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,2] value GPU0.VRAM_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,0] text <RAM> hex=52414d color=c26693 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,1] value RAM.USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,2] value RAM.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,0] value GLOBAL.ENGINE_NAME unit=<>/0 color=eb5b5b precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,1] value GLOBAL.FPS unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,2] value GLOBAL.FRAMETIME unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [7,0] graph GLOBAL.FRAMETIMES style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=3 truncate=0 reserve=4/0 align=0}
+    [7,1] null
+    [7,2] null
+case bad_window_position_falls_back
+font=<default> font_size=24 fps_limit=0 no_display=0 hide_hud=0 output=<app> remember_focus=0
+blacklist=[] blacklisted gamescope=1 game.exe=0 other=0
+windows=1
+window 0 background=1 position=10,10
+  table font=<> font_size=24 cols=3 padding=0 col_gap=8 row_gap=-2 debug=0 trim=0 rows=8
+    [0,0] text <GPU> hex=475055 color=2e9762 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,1] value GPU0.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,2] value GPU0.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,0] null
+    [1,1] value GPU0.CORE_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,2] value GPU0.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,0] text <CPU> hex=435055 color=2e97cb style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,1] value CPU.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,2] value CPU.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,0] null
+    [3,1] value CPU.FREQ unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,2] value CPU.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,0] text <VRAM> hex=5652414d color=ad64c1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,1] value GPU0.VRAM_USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,2] value GPU0.VRAM_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,0] text <RAM> hex=52414d color=c26693 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,1] value RAM.USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,2] value RAM.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,0] value GLOBAL.ENGINE_NAME unit=<>/0 color=eb5b5b precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,1] value GLOBAL.FPS unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,2] value GLOBAL.FRAMETIME unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [7,0] graph GLOBAL.FRAMETIMES style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=3 truncate=0 reserve=4/0 align=0}
+    [7,1] null
+    [7,2] null
+case format_cell_error_falls_back
+font=<default> font_size=20 fps_limit=0 no_display=0 hide_hud=0 output=<app> remember_focus=0
+blacklist=[] blacklisted gamescope=1 game.exe=0 other=0
+windows=1
+window 0 background=1 position=10,10
+  table font=<> font_size=20 cols=3 padding=0 col_gap=8 row_gap=-2 debug=0 trim=0 rows=8
+    [0,0] text <GPU> hex=475055 color=2e9762 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,1] value GPU0.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [0,2] value GPU0.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,0] null
+    [1,1] value GPU0.CORE_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [1,2] value GPU0.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,0] text <CPU> hex=435055 color=2e97cb style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,1] value CPU.LOAD unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [2,2] value CPU.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,0] null
+    [3,1] value CPU.FREQ unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [3,2] value CPU.POWER unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,0] text <VRAM> hex=5652414d color=ad64c1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,1] value GPU0.VRAM_USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [4,2] value GPU0.VRAM_CLOCK unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,0] text <RAM> hex=52414d color=c26693 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,1] value RAM.USED unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [5,2] value RAM.TEMP unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,0] value GLOBAL.ENGINE_NAME unit=<>/0 color=eb5b5b precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,1] value GLOBAL.FPS unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [6,2] value GLOBAL.FRAMETIME unit=<>/0 color=FFFFFFFF precision=1 style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=1 truncate=0 reserve=4/0 align=0}
+    [7,0] graph GLOBAL.FRAMETIMES style{pad=-1 sep=0 sep_text=<> sep_color=FFFFFF sep_thick=1 bg=<> font_size=0 font_scale=1 colspan=3 truncate=0 reserve=4/0 align=0}
+    [7,1] null
+    [7,2] null

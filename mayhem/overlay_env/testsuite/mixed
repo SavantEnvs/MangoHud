@@ -1,0 +1,1 @@
+read_cfg,cpu_temp,gpu_temp,output_folder=~/logs,font_file=~/f.ttf,media_player_format={title};{artist},blacklist=a+b,cpu_load_value=50+90,gpu_text=GPU\,0

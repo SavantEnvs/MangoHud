@@ -1,0 +1,43 @@
+options:
+  font_size: 20
+  fps_limit: 60
+  blacklist: [steam, game]
+  no_display: false
+hud_table:
+  rows:
+    - [ {text: GPU, color: "2e9762"},
+        {value: [GPU, 0, LOAD]},
+        {value: [GPU, 0, TEMP]}
+    ]
+
+    - [ null,
+        {value: [GPU, 0, CORE_CLOCK]},
+        {value: [GPU, 0, POWER]}
+    ]
+
+    - [ {text: CPU, color: "2e97cb"},
+        {value: [CPU, LOAD]},
+        {value: [CPU, TEMP]}
+    ]
+
+    - [ null,
+        {value: [CPU, FREQ]},
+        {value: [CPU, POWER]}
+    ]
+
+    - [ {text: VRAM, color: "ad64c1"},
+        {value: [GPU, 0, VRAM_USED]},
+        {value: [GPU, 0, VRAM_CLOCK]}
+    ]
+
+    - [ {text: RAM, color: "c26693"},
+        {value: [RAM, USED]},
+        {value: [RAM, TEMP]}
+    ]
+
+    - [ {value: ENGINE_NAME, color: "eb5b5b"},
+        {value: FPS},
+        {value: FRAMETIME}
+    ]
+
+    - [ {graph: FRAMETIMES, colspan: 3}]

@@ -1,0 +1,11 @@
+project: savantenvs/MangoHud
+target: fps_metrics
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fps_metrics/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_fps_metrics
+    libfuzzer: true
+    timeout: 5

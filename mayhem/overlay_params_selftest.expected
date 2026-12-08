@@ -1,0 +1,105 @@
+case file-basic
+position=7
+gpu_color=ff0000ff cpu_color=ff80ff00 text_color=ffffffff background_color=ff020202
+fps_limit=[60,30,0]
+fps_limit_method=0
+preset=[-1,0,1,2,3,4]
+fps_metrics=[avg,0.01]
+fps_value=[30,60]
+gpu_load_color=[4278253881,4278844925,4280427186]
+font_size=30 background_alpha=0.25 offset_x=12 offset_y=0 width=413 table_columns=3
+enabled fps=1 frame_timing=0 cpu_stats=1 gpu_stats=1 histogram=1
+no_display=0
+options.custom_text=<a,b c>
+fps_text=<FRAMES>
+gpu_text=[GPU0,GPU1]
+case file-preset
+position=0
+gpu_color=ff62972e cpu_color=ffcb972e text_color=ffffffff background_color=ff020202
+fps_limit=[0]
+fps_limit_method=1
+preset=[1]
+fps_metrics=[]
+fps_value=[30,60]
+gpu_load_color=[4278253881,4278844925,4280427186]
+font_size=24 background_alpha=0.5 offset_x=0 offset_y=0 width=40 table_columns=3
+enabled fps=1 frame_timing=1 cpu_stats=0 gpu_stats=0 histogram=0
+no_display=0
+options.custom_text=<(none)>
+fps_text=<>
+gpu_text=[]
+case file-loadcolors
+position=0
+gpu_color=ff62972e cpu_color=ffcb972e text_color=ffffffff background_color=ff020202
+fps_limit=[0]
+fps_limit_method=1
+preset=[-1,0,1,2,3,4]
+fps_metrics=[]
+fps_value=[30,60]
+gpu_load_color=[4294901760,4278255360,4278190335]
+font_size=24 background_alpha=0.5 offset_x=0 offset_y=0 width=441 table_columns=4
+enabled fps=1 frame_timing=1 cpu_stats=1 gpu_stats=1 histogram=0
+no_display=1
+options.custom_text=<(none)>
+fps_text=<>
+gpu_text=[]
+case env-basic
+position=2
+gpu_color=ff00ff00 cpu_color=ffcb972e text_color=ffffffff background_color=ff020202
+fps_limit=[144,72]
+fps_limit_method=1
+preset=[-1,0,1,2,3,4]
+fps_metrics=[avg,0.001]
+fps_value=[30,60]
+gpu_load_color=[4278253881,4278844925,4280427186]
+font_size=18 background_alpha=0.5 offset_x=0 offset_y=7 width=248 table_columns=3
+enabled fps=1 frame_timing=1 cpu_stats=0 gpu_stats=1 histogram=0
+no_display=0
+options.custom_text=<(none)>
+fps_text=<>
+gpu_text=[]
+case env-escaped
+position=0
+gpu_color=ff62972e cpu_color=ffcb972e text_color=ffefcdab background_color=ff020202
+fps_limit=[0]
+fps_limit_method=1
+preset=[-1,0,1,2,3,4]
+fps_metrics=[]
+fps_value=[30,60]
+gpu_load_color=[4278253881,4278844925,4280427186]
+font_size=24 background_alpha=0.5 offset_x=0 offset_y=0 width=300 table_columns=3
+enabled fps=1 frame_timing=1 cpu_stats=1 gpu_stats=1 histogram=0
+no_display=0
+options.custom_text=<a=b>
+fps_text=<hello,world:x>
+gpu_text=[]
+case env-preset
+position=0
+gpu_color=ff62972e cpu_color=ffcb972e text_color=ffffffff background_color=ff020202
+fps_limit=[0]
+fps_limit_method=1
+preset=[0]
+fps_metrics=[]
+fps_value=[30,60]
+gpu_load_color=[4278253881,4278844925,4280427186]
+font_size=24 background_alpha=0.5 offset_x=0 offset_y=0 width=331 table_columns=3
+enabled fps=1 frame_timing=1 cpu_stats=1 gpu_stats=1 histogram=0
+no_display=1
+options.custom_text=<(none)>
+fps_text=<>
+gpu_text=[]
+case env-full
+position=0
+gpu_color=ff62972e cpu_color=ffcb972e text_color=ffffffff background_color=ff020202
+fps_limit=[0]
+fps_limit_method=1
+preset=[-1,0,1,2,3,4]
+fps_metrics=[]
+fps_value=[30,60]
+gpu_load_color=[4278253881,4278844925,4280427186]
+font_size=24 background_alpha=0.5 offset_x=0 offset_y=0 width=379 table_columns=3
+enabled fps=1 frame_timing=1 cpu_stats=1 gpu_stats=0 histogram=0
+no_display=0
+options.custom_text=<(none)>
+fps_text=<>
+gpu_text=[]
